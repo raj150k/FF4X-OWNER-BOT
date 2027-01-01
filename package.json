@@ -1,0 +1,17 @@
+{
+  "name": "ff4x-owner-bot",
+  "version": "1.0.0",
+  "description": "FF4X OWNER Bot — forwards any user message/photo/video to the FF4X Owner Telegram ID with sender name/username/ID; owner replies relay back",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "telegraf": "^4.16.3"
+  }
+}
